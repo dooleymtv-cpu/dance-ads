@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "slots": [
+    {"id": 1, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 2, "group_id": "grp_4d416b28-1399-47b1-9141-1a7ad3493f45", "listing_id": "", "link": "", "header": ""},
+    {"id": 2, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 0, "group_id": "", "listing_id": "", "link": "", "header": ""},
+    {"id": 3, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 0, "group_id": "", "listing_id": "", "link": "", "header": ""},
+    {"id": 4, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 0, "group_id": "", "listing_id": "", "link": "", "header": ""},
+    {"id": 5, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 1, "group_id": "", "listing_id": "", "link": "https://discord.gg/xPMrNN7", "header": "JOIN OUR DISCORD"},
+    {"id": 6, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 2, "group_id": "grp_a93e7576-dcdd-4b4e-bfe5-38920658244f", "listing_id": "", "link": "", "header": ""},
+    {"id": 7, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 0, "group_id": "", "listing_id": "", "link": "", "header": ""},
+    {"id": 8, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 2, "group_id": "grp_0b63ca6c-2527-40db-904b-3a6395045a4c", "listing_id": "", "link": "", "header": ""},
+    {"id": 9, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 1, "group_id": "", "listing_id": "", "link": "https://discord.gg/W9Js7NUQ4a", "header": "JOIN THE DISCORD"},
+    {"id": 10, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 2, "group_id": "grp_4d416b28-1399-47b1-9141-1a7ad3493f45", "listing_id": "", "link": "", "header": ""},
+    {"id": 11, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 0, "group_id": "", "listing_id": "", "link": "", "header": ""},
+    {"id": 12, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 0, "group_id": "", "listing_id": "", "link": "", "header": ""},
+    {"id": 13, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 0, "group_id": "", "listing_id": "", "link": "", "header": ""},
+    {"id": 14, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 1, "group_id": "", "listing_id": "", "link": "https://discord.gg/xPMrNN7", "header": "JOIN OUR DISCORD"},
+    {"id": 15, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 0, "group_id": "", "listing_id": "", "link": "", "header": ""},
+    {"id": 16, "active": false, "sponsor": "Example Sponsor", "start": "2026-12-01T00:00:00Z", "end": "2026-12-31T23:59:59Z", "images": ["a"], "rotate_seconds": 30, "click": 0, "group_id": "", "listing_id": "", "link": "", "header": ""}
+  ]
+}
